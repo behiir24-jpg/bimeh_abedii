@@ -1,0 +1,1 @@
+export default function App(){return (<div dir='rtl' style={{fontFamily:'Tahoma',padding:20}}>نسخهٔ دمو بیمه عابدی - نسخهٔ نهایی شامل معرفی و فروش آنلاین. لطفاً فایل README را ببینید.</div>);} 
